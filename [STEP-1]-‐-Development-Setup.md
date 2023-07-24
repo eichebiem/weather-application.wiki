@@ -6,21 +6,47 @@
 
 # 1. Download Homebrew
 
-## Requirements:
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# 2. Download RVM and install Ruby
+
+    \curl -sSL https://get.rvm.io | bash -s stable
+
+ Note: To start using RVM you need to run `source /Users/<user_folder_name>/.rvm/scripts/rvm ` in all your open shell windows, in rare cases you need to reopen all shell windows.
+
+ Install Ruby 2.7.0 (Pazu uses Ruby 2.7.0)
+
+    rvm install 2.7.0
+
+ Set Ruby 2.7.0 as the default version
+
+    rvm --default use 2.7.0
+
+ Install Rails 6.0.3.3
+
+    gem install rails -v '~> 6.0.3.3'
+
+# 3. Download and install MySQL
+
+    brew install mysql
+
+ Install brew services
+
+    brew tap homebrew/services
+
+ Load and start the MySQL service
+
+    brew services start mysql
+
+ **Expected output: `Successfully started mysql (label: homebrew.mxcl.mysql)`**
+
+ Execute the following command to check if MySQL is successfully installed
+
+    mysql -u root
+
+ Now your MySQL is ready.
 
 
-* ubuntu-16.04.2-server-amd64.iso
-* putty or MobaXterm
-
-
-**NOTE**: Sir Andrew has prepared development servers for those who failed to setup their own Ubuntu server VMs.
-
-
-**For those with own VMs:**
-
-1. Setup username and password
-
-2. Setup NAT Port forwarding (via OracleVM >> Settings >> Network >> Advanced >> Port Forwarding)
 
 
      * Rule 1:  2210 - 22 (SSH)
