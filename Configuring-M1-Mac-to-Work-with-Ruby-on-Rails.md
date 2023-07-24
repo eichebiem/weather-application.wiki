@@ -12,4 +12,4 @@
 
 6. Re-open Terminal and run `uname -m`
 
-*If response is `x86_64`, your M1 is now using Rosetta, proceed to xxx Step #1*
+*If response is `x86_64`, your M1 is now using Rosetta, proceed to [[STEP 1] - Development Setup](https://github.com/eichebiem/weather-application/wiki/%5B%E2%80%90STEP%E2%80%901%E2%80%90%5D%E2%80%90Development%E2%80%90Environment%E2%80%90Setup) Step #1*
