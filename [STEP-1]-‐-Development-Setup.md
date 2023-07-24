@@ -143,10 +143,9 @@
 
     yarn -v
 
- compile yarn assets 
+ compile yarn assets, write this command inside pazu folder
 
     yarn install --check-files
 
- **NOTE**: write this command inside pazu folder
 
 
