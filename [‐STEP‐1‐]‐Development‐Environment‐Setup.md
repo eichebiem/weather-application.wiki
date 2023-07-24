@@ -1,5 +1,10 @@
-# 1. Prepare Ubuntu Server VM (virtual machine)
+**NOTE**: Before we start, determine first whether you're using an Intel or Silicon chip MacBook.
 
+**For those who has Intel chip, proceed to Step #1:**
+
+**For those who has Silicon chip, proceed to [Preparing MacBook](www.facebook.com) :**
+
+# 1. Download Homebrew
 
 ## Requirements:
 
