@@ -2,7 +2,7 @@
 
 **For those who has Intel chip, proceed to Step #1:**
 
-**For those who has Silicon chip, proceed to [Preparing MacBook](www.facebook.com) :**
+**For those who has Silicon chip, proceed to [Configuring M1 Mac to Work with Ruby on Rails](https://github.com/eichebiem/weather-application/wiki/Configuring-M1-Mac-to-Work-with-Ruby-on-Rails) :**
 
 # 1. Download Homebrew
 
