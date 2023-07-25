@@ -153,7 +153,7 @@
 
     bundle install
 
- Create database, create tables and seed data
+ Create database, Create tables and Seed data
 
     rails db:create db:migrate db:seed
 
