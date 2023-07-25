@@ -147,5 +147,20 @@
 
     yarn install --check-files
 
+# 7. Start Rails application
 
+ Install the dependencies specified in your Gemfile (go to the project directory, assuming you already git cloned a git project)
 
+    bundle install
+
+ Create database, create tables and seed data
+
+    rails db:create db:migrate db:seed
+
+ Start Rails Server
+
+    rails s
+
+ Start Jobs Server
+
+    rails jobs:work
